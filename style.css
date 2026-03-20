@@ -1,0 +1,25 @@
+body {
+    background: linear-gradient(pink, red);
+    text-align: center;
+    font-family: Arial;
+    color: white;
+}
+
+.container {
+    margin-top: 100px;
+}
+
+.photo {
+    width: 150px;
+    border-radius: 50%;
+    margin: 20px;
+}
+
+button {
+    padding: 10px 20px;
+    border: none;
+    background: white;
+    color: red;
+    border-radius: 20px;
+    font-size: 16px;
+}
